@@ -32,5 +32,5 @@ Python • SQLite • Streamlit
 
 ## 📫 Me contacter
 
-- LinkedIn : https://linkedin.com/in/votre-profil
-- Email : votre@email.com
+- LinkedIn : www.linkedin.com/in/aminata-yasmine-savane
+- Email : aminatayasminesavane@gmail.com
