@@ -1,16 +1,36 @@
-## Hi there 👋
+# Bonjour 👋, je suis Aminata Yasmine SAVANE
 
-<!--
-**Aminata20011/Aminata20011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Data Engineer | Data Analyst
 
-Here are some ideas to get you started:
+Je suis passionnée par la conception de pipelines de données, l'automatisation des traitements ETL et la valorisation des données.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Compétences
+
+- Python
+- SQL
+- PostgreSQL
+- ETL
+- Streamlit
+- Docker
+- Git
+- Pandas
+- Power BI
+
+---
+
+## 📂 Projets
+
+### 🚲 Velib ETL
+Pipeline ETL automatisé collectant les données des stations Vélib' de Paris.
+
+Technologies :
+Python • SQLite • Streamlit
+
+---
+
+## 📫 Me contacter
+
+- LinkedIn : https://linkedin.com/in/votre-profil
+- Email : votre@email.com
