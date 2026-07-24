@@ -1,4 +1,4 @@
-# Bonjour 👋, je suis Aminata Yasmine SAVANE
+# Bonjour, je suis Aminata Yasmine SAVANE
 
 🎯 Data Engineer | Data Analyst
 
