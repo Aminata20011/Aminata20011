@@ -5,6 +5,11 @@
 Je suis passionnée par la conception de pipelines de données, l'automatisation des traitements ETL et la valorisation des données.
 
 ---
+## Badges
+
+<img src="badge-ai-skills-fest.png" alt="Microsoft AI Skills Fest 2026" width="120">
+
+Microsoft AI Skills Fest 2026
 
 ##  Compétences
 
