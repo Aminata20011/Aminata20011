@@ -1,12 +1,12 @@
 # Bonjour, je suis Aminata Yasmine SAVANE
 
-🎯 Data Engineer | Data Analyst
+ Data Engineer | Data Analyst
 
 Je suis passionnée par la conception de pipelines de données, l'automatisation des traitements ETL et la valorisation des données.
 
 ---
 
-## 🚀 Compétences
+##  Compétences
 
 - Python
 - SQL
@@ -20,17 +20,11 @@ Je suis passionnée par la conception de pipelines de données, l'automatisation
 
 ---
 
-## 📂 Projets
 
-### 🚲 Velib ETL
-Pipeline ETL automatisé collectant les données des stations Vélib' de Paris.
-
-Technologies :
-Python • SQLite • Streamlit
 
 ---
 
-## 📫 Me contacter
+##  Me contacter
 
 - LinkedIn : www.linkedin.com/in/aminata-yasmine-savane
 - Email : aminatayasminesavane@gmail.com
