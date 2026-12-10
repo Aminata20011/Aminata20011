@@ -7,7 +7,7 @@ Je suis passionnée par la conception de pipelines de données, l'automatisation
 ---
 ## Badges
 
-<img src="badge-ai-skills-fest.png" alt="Microsoft AI Skills Fest 2026" width="120">
+<img src="badge microsoft.png" alt="Microsoft AI Skills Fest 2026" width="120">
 
 Microsoft AI Skills Fest 2026
 
